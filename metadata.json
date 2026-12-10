@@ -1,0 +1,5 @@
+{
+  "name": "Image Encryption Tool Pro",
+  "description": "AES-256-GCM image encryption, decryption, metadata forensics inspector, privacy risk analyzer, and operation history suite.",
+  "requestFramePermissions": []
+}
